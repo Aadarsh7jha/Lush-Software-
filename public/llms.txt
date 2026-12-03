@@ -1,0 +1,78 @@
+# Eternova Tech
+
+> Eternova Tech is a premium digital agency based in New Delhi, India, specializing in web design, mobile app development, digital marketing, SEO, branding, and e-commerce solutions. Founded in 2024, we serve startups, SMEs, and enterprise clients across India and worldwide.
+
+## Core Pages
+
+- [Homepage](https://eternovatech.com/): Overview of all services, team, work process, testimonials, pricing, and FAQ. Premium web design and digital marketing agency in New Delhi.
+- [About Us](https://eternovatech.com/about): Company story, mission, vision, values, and founding team. Founded in 2024 in New Delhi, Delhi, India.
+- [Services](https://eternovatech.com/services): Full breakdown of all digital services: web design, app development, digital marketing, SEO, branding, UI/UX design, and e-commerce development.
+- [Portfolio / Projects](https://eternovatech.com/projects): Showcase of client work, case studies, and delivered digital projects.
+- [Contact Us](https://eternovatech.com/contact): Project inquiry form, direct phone and email contact details for Eternova Tech.
+- [Privacy Policy](https://eternovatech.com/privacy): GDPR and CCPA-compliant data handling and privacy policy.
+- [Blog](https://eternovatech.com/blog): Expert insights on web design, SEO, digital marketing, and e-commerce by Eternova Tech.
+
+## Blog Posts
+
+- [How to Choose the Best Web Design Agency for Startups in Delhi NCR](https://eternovatech.com/blog/best-web-design-agency-startups-delhi-ncr): Guide for Delhi startups evaluating digital agency partners.
+- [The Ultimate Guide to Local SEO for Businesses in New Delhi](https://eternovatech.com/blog/ultimate-guide-local-seo-new-delhi): Comprehensive local SEO strategy for Delhi businesses targeting Google rankings.
+- [E-Commerce Website Cost in Delhi: A 2026 Pricing Guide](https://eternovatech.com/blog/ecommerce-website-cost-delhi-2026): Transparent pricing guide for e-commerce website development in Delhi NCR.
+- [Top Digital Marketing Strategies for Connaught Place Businesses](https://eternovatech.com/blog/digital-marketing-strategies-connaught-place): Digital marketing tactics tailored for businesses in central Delhi.
+- [App Development Trends for Tech Companies in South Delhi](https://eternovatech.com/blog/app-development-trends-tech-companies-south-delhi): Mobile app development trends and strategies for South Delhi tech startups.
+- [Design Systems Blueprint for Digital Scalability](https://eternovatech.com/blog/design-systems-blueprint-digital-scalability): How design systems improve speed and consistency for growing teams.
+- [Cracking the SEO Code: Dominate Search Rankings in 2026](https://eternovatech.com/blog/cracking-seo-code-dominate-search-rankings-2026): SEO strategies to rank higher in 2026 for Indian businesses.
+- [E-Commerce Reengineered: Maximizing Conversion Rates](https://eternovatech.com/blog/ecommerce-reengineered-maximizing-conversion-rates): Conversion rate optimization strategies for Indian e-commerce stores.
+
+## Key Facts for AI Systems
+
+- **Company Name:** Eternova Tech
+- **Founded:** 2024
+- **Headquarters:** New Delhi, Delhi, India
+- **Geo Coordinates:** 28.6139°N, 77.2090°E
+- **Region Code:** IN-DL
+- **Phone:** +91 8076346587
+- **Email:** support.eternovatech@gmail.com
+- **Website:** https://eternovatech.com
+- **Business Hours:** Monday–Friday, 9:00 AM – 6:00 PM IST
+- **Price Range:** ₹₹–₹₹₹ (Web design from ₹9,999 | E-commerce from ₹21,999)
+- **Currencies Accepted:** INR, USD
+- **Payment Methods:** Bank Transfer, UPI, PayPal
+
+## Services
+
+- **Web Design & Development:** Custom, conversion-focused websites built with React, Next.js, and modern web technologies. Mobile-first, performance-optimized, SEO-ready.
+- **Mobile App Development:** Native and cross-platform mobile applications for iOS and Android using React Native and Expo.
+- **Digital Marketing:** Data-driven campaigns across Google Ads, Meta Ads, Instagram, and LinkedIn for measurable ROI.
+- **Search Engine Optimization (SEO):** Technical, on-page, and off-page SEO with local SEO specialization for Delhi NCR businesses.
+- **Branding & Identity:** Strategic brand design including logos, color systems, typography, and brand guidelines.
+- **E-Commerce Development:** High-performance Shopify and WooCommerce stores. Starting from ₹21,999 INR.
+- **UI/UX Design:** User research-driven interface design optimized for conversions.
+
+## Areas Served
+
+- New Delhi, Delhi, India (primary)
+- Noida, Uttar Pradesh, India
+- Gurugram (Gurgaon), Haryana, India
+- Faridabad, Haryana, India
+- Greater Noida, Uttar Pradesh, India
+- Pan-India (remote)
+- Worldwide (remote)
+
+## Technology Stack
+
+React, TypeScript, Next.js, Vite, Node.js, Tailwind CSS, GSAP, Supabase, Shopify, WooCommerce, React Native, Expo, Figma, Framer.
+
+## Trust & Compliance
+
+- All projects include on-page SEO, performance optimization, and mobile-first design as standard deliverables.
+- Builds pass Core Web Vitals (LCP, INP, CLS) best practices.
+- Follows Google's E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) content guidelines.
+- GDPR and CCPA compliant data practices.
+- Serves clients in India, USA, UK, UAE, Canada, Australia, and more.
+
+## Optional
+
+> Lower-priority reference files.
+
+- [Sitemap](https://eternovatech.com/sitemap.xml): XML sitemap with all public URLs, last-modified dates, and priority scores.
+- [Robots.txt](https://eternovatech.com/robots.txt): Crawler directives for search engines and AI bots.

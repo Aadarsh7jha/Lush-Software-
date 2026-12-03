@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="48" viewBox="0 0 260 48" fill="none">
+  <rect width="48" height="48" rx="14" fill="#0776FC"/>
+  <path d="M15 13V35H34" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 13V26" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <text x="62" y="21" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing="0.5">LUSH</text>
+  <text x="62" y="38" fill="#0776FC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">SOFTWARE DEVELOPMENT</text>
+</svg>

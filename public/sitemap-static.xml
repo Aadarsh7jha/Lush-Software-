@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- ─── Homepage ─────────────────────────────────────────────────────────── -->
+  <url>
+    <loc>https://eternovatech.com/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://eternovatech.com/og-home.png</image:loc>
+      <image:title>Lush Software Development — Premium Digital Agency Homepage</image:title>
+      <image:caption>Lush Software Development — Premium Web Design &amp; Digital Marketing Agency based in New Delhi, India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://eternovatech.com/hero_img-new2.png</image:loc>
+      <image:title>Lush Software Development Creative Agency Hero Image</image:title>
+      <image:caption>Premium creative agency team delivering digital excellence</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ─── Core Pages ────────────────────────────────────────────────────────── -->
+  <url>
+    <loc>https://eternovatech.com/services</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/contact</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/about</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/projects</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/privacy</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- ─── Service Sub-Pages ─────────────────────────────────────────────────── -->
+  <url>
+    <loc>https://eternovatech.com/services/web-design</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/services/mobile-app-development</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/services/digital-marketing</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/services/brand-identity</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eternovatech.com/services/ui-ux-design</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ─── Blog Hub ──────────────────────────────────────────────────────────── -->
+  <!-- NOTE: Individual blog post URLs are served by /api/sitemap (dynamic, Supabase-powered). -->
+  <!-- This static file only lists the blog index page. Blog posts are in the dynamic sitemap. -->
+  <url>
+    <loc>https://eternovatech.com/blog</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+</urlset>

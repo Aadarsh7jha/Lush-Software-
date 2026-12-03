@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- ─── Core Viewport (Mobile-First Indexing) ─── -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ─── Default Title & Meta Description ─── -->
+    <title>Lush Software Development — #1 Web Design &amp; Digital Marketing Agency New Delhi</title>
+    <meta name="description" content="Lush Software Development is New Delhi's top-rated web design and digital marketing agency. We build blazing-fast, SEO-optimized websites for startups and businesses across Delhi NCR, Noida, Gurugram, and worldwide." />
+    <meta name="keywords" content="web design agency Delhi, digital marketing company Delhi NCR, website development New Delhi, SEO company Delhi, app development Delhi NCR, branding agency New Delhi, e-commerce website Delhi, web design agency Noida, digital marketing Gurugram" />
+    <meta name="author" content="Lush Software Development" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+    <!-- ─── Canonical URL ─── -->
+    <!-- Static fallback canonical for the SPA shell.
+         The prerender script (scripts/prerender.js) removes this and injects the correct
+         per-page canonical for every pre-rendered route. For non-prerendered pages (e.g.
+         when JS hasn't run yet), this prevents Google from treating the SPA shell as a
+         duplicate of every route it crawls. -->
+    <link rel="canonical" href="https://eternovatech.com/" />
+
+    <!-- ─── Hreflang (global defaults, overridden per-page by SEO.tsx) ─── -->
+    <link rel="alternate" hreflang="en" href="https://eternovatech.com/" />
+    <link rel="alternate" hreflang="en-IN" href="https://eternovatech.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://eternovatech.com/" />
+
+    <!-- ─── Theme Color (Brand Blue) ─── -->
+    <meta name="theme-color" content="#0776FC" />
+    <meta name="msapplication-TileColor" content="#0776FC" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+
+    <!-- ─── Web App Identity ─── -->
+    <meta name="application-name" content="Lush Software Development" />
+    <meta name="generator" content="Vite + React" />
+
+    <!-- ─── Open Graph (Social Sharing) ─── -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lush Software Development" />
+    <meta property="og:title" content="Lush Software Development — #1 Web Design &amp; Digital Marketing Agency New Delhi" />
+    <meta property="og:description" content="Lush Software Development is New Delhi's top-rated web design and digital marketing agency. We build blazing-fast, SEO-optimized websites for startups and businesses across Delhi NCR and India." />
+    <meta property="og:image" content="https://eternovatech.com/og-home.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lush Software Development — Premium Digital Agency New Delhi" />
+    <!-- NOTE: og:url must NOT have trailing slash (matches trailingSlash:false in vercel.json) -->
+    <meta property="og:url" content="https://eternovatech.com" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- ─── Twitter / X Card ─── -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@LushTech" />
+    <meta name="twitter:creator" content="@LushTech" />
+    <meta name="twitter:title" content="Lush Software Development — #1 Web Design &amp; Digital Marketing Agency New Delhi" />
+    <meta name="twitter:description" content="Premium web design &amp; digital marketing agency in New Delhi. Websites that rank, convert, and scale." />
+    <meta name="twitter:image" content="https://eternovatech.com/og-home.png" />
+
+    <!-- ─── Favicon ─── -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <link rel="mask-icon" href="/favicon.svg" color="#0776FC" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- ─── Local SEO Geo Tags ─── -->
+    <meta name="geo.region" content="IN-DL" />
+    <meta name="geo.placename" content="New Delhi" />
+    <meta name="geo.position" content="28.6139;77.2090" />
+    <meta name="ICBM" content="28.6139, 77.2090" />
+
+    <!-- ─── Google Search Console Verification ─── -->
+    <!-- ⚠ ACTION REQUIRED: Replace YOUR_GSC_CODE_HERE with your real Google Search Console HTML tag code -->
+    <!-- Get it from: Google Search Console → Settings → Ownership verification → HTML tag -->
+    <!-- <meta name="google-site-verification" content="YOUR_GSC_CODE_HERE" /> -->
+
+    <!-- ─── Performance: Preconnect (Critical — reduces DNS lookup time) ─── -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://www.google-analytics.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://region1.analytics.google.com" />
+
+    <!-- ─── Performance: DNS Prefetch (Non-critical external origins) ─── -->
+    <link rel="dns-prefetch" href="//images.unsplash.com" />
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="//www.google-analytics.com" />
+
+    <!-- ─── Performance: Preload Critical Resources ─── -->
+    <!-- Preload hero font subset (prevents FOUC) -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap" as="style" />
+    <!-- Preload hero image — uses actual file in /public -->
+    <link rel="preload" href="/hero_img-new2.png" as="image" fetchpriority="high" />
+
+    <!-- ─── Fonts ─── -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- ─── AI / LLM Crawler Discovery ─── -->
+    <link rel="ai-content-policy" href="/llms.txt" />
+
+    <!-- ─── Google Analytics (GA4) ─── -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LW4581CTDM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LW4581CTDM');
+    </script>
+
+    <!-- ─── Static Knowledge Graph Schema (for Google & AI Crawlers) ─── -->
+    <!-- This JSON-LD runs at crawl time (before JS hydration) so it is always visible -->
+    <!-- Blog section is explicitly listed in hasPart so Google indexes it as a subpage of the brand -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://eternovatech.com/#organization",
+          "name": "Lush Software Development",
+          "legalName": "Lush Software Development",
+          "url": "https://eternovatech.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://eternovatech.com/#logo",
+            "url": "https://eternovatech.com/favicon.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Lush Software Development — Premium Digital Agency New Delhi"
+          },
+          "image": "https://eternovatech.com/og-home.png",
+          "description": "Lush Software Development is a premium digital agency based in New Delhi, India, specializing in web design, mobile app development, digital marketing, local SEO for Delhi businesses, branding, and e-commerce solutions.",
+          "foundingDate": "2024",
+          "foundingLocation": {
+            "@type": "Place",
+            "name": "New Delhi, Delhi, India"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New Delhi",
+            "addressRegion": "DL",
+            "postalCode": "110048",
+            "addressCountry": "IN"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 28.6139,
+            "longitude": 77.209
+          },
+          "telephone": "+91 79999 99477",
+          "email": "support.eternovatech@gmail.com",
+          "priceRange": "₹₹–₹₹₹",
+          "currenciesAccepted": "INR, USD",
+          "paymentAccepted": "Bank Transfer, UPI, PayPal, Credit Card",
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/lush_softwaredevelopment/"
+          ],
+          "areaServed": [
+            { "@type": "City", "name": "New Delhi", "sameAs": "https://www.wikidata.org/wiki/Q1353" },
+            { "@type": "City", "name": "Noida" },
+            { "@type": "City", "name": "Gurugram" },
+            { "@type": "City", "name": "Faridabad" },
+            { "@type": "City", "name": "Greater Noida" },
+            { "@type": "Country", "name": "India", "sameAs": "https://www.wikidata.org/wiki/Q668" }
+          ],
+          "knowsAbout": [
+            "Web Design Delhi", "Digital Marketing Delhi NCR", "SEO Services New Delhi",
+            "Mobile App Development Delhi", "E-Commerce Website Development", "Branding Agency Delhi"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://eternovatech.com/#website",
+          "name": "Lush Software Development",
+          "url": "https://eternovatech.com",
+          "description": "Premium web design, digital marketing, and app development agency based in New Delhi, India.",
+          "publisher": { "@id": "https://eternovatech.com/#organization" },
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": { "@type": "EntryPoint", "urlTemplate": "https://eternovatech.com/blog?q={search_term_string}" },
+            "query-input": "required name=search_term_string"
+          },
+          "hasPart": [
+            { "@type": "WebPage", "@id": "https://eternovatech.com/#webpage", "name": "Home", "url": "https://eternovatech.com/" },
+            { "@type": "CollectionPage", "@id": "https://eternovatech.com/blog#webpage", "name": "Lush Software Development Blog — Web Design, SEO & Digital Marketing Insights", "url": "https://eternovatech.com/blog" },
+            { "@type": "WebPage", "@id": "https://eternovatech.com/services#webpage", "name": "Services", "url": "https://eternovatech.com/services" },
+            { "@type": "AboutPage", "@id": "https://eternovatech.com/about#webpage", "name": "About", "url": "https://eternovatech.com/about" }
+          ]
+        },
+        {
+          "@type": ["LocalBusiness", "ProfessionalService"],
+          "@id": "https://eternovatech.com/#localbusiness",
+          "name": "Lush Software Development",
+          "alternateName": ["Lush Software Development Delhi", "Lush Software Development Digital Agency"],
+          "url": "https://eternovatech.com",
+          "image": ["https://eternovatech.com/og-home.png", "https://eternovatech.com/hero_img-new2.png"],
+          "telephone": "+91 79999 99477",
+          "email": "support.eternovatech@gmail.com",
+          "priceRange": "₹₹–₹₹₹",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "R-254, Greater Kailash-1",
+            "addressLocality": "New Delhi",
+            "addressRegion": "DL",
+            "postalCode": "110048",
+            "addressCountry": "IN"
+          },
+          "geo": { "@type": "GeoCoordinates", "latitude": 28.6139, "longitude": 77.209 },
+          "hasMap": "https://maps.google.com/?q=New+Delhi+India",
+          "serviceArea": [
+            { "@type": "City", "name": "New Delhi" },
+            { "@type": "City", "name": "Noida" },
+            { "@type": "City", "name": "Gurugram" },
+            { "@type": "City", "name": "Faridabad" },
+            { "@type": "Country", "name": "India" }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- ─── Critical Inline CSS (prevents FOUC / CLS) ─── -->
+    <style>
+      /* Critical path: prevent layout shift on load */
+      html { scroll-behavior: smooth; }
+      body { margin: 0; background-color: #F9F8F5; }
+      #root { min-height: 100vh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

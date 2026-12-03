@@ -1,0 +1,152 @@
+﻿# robots.txt — Eternova Tech
+# https://eternovatech.com
+# Updated: 2026-05-29
+
+# ─── Default: Allow all well-behaved bots ───────────────────────────────────
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /admin/
+
+# ─── Google (primary search engine) ─────────────────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+# Google AI (Gemini, AI Overviews, Bard) — ALLOW for AI Overviews visibility
+User-agent: Google-Extended
+Allow: /
+
+# ─── Bing / Microsoft ────────────────────────────────────────────────────────
+User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: AdIdxBot
+Allow: /
+
+# ─── Other major search engines ──────────────────────────────────────────────
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Sogou
+Allow: /
+
+User-agent: Exabot
+Allow: /
+
+# ─── AI Search/Retrieval Crawlers ────────────────────────────────────────────
+# These crawlers fetch content to provide real-time AI-generated answers.
+# Allowing them ensures visibility in ChatGPT, Perplexity, Claude, etc.
+
+# OpenAI — ChatGPT retrieval (NOT training)
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI — ChatGPT user browsing
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude — live web retrieval
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# You.com AI search
+User-agent: YouBot
+Allow: /
+
+# Brave Search AI
+User-agent: Brave
+Allow: /
+
+# Apple (Siri, Apple Intelligence)
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Amazon (Alexa, Bedrock)
+User-agent: Amazonbot
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# ByteDance / TikTok AI
+User-agent: Bytespider
+Allow: /
+
+# ─── AI Training Crawlers — Allow (opt-in for brand visibility) ──────────────
+# We allow training crawlers so AI models learn about Eternova Tech.
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Common Crawl (used by many AI training pipelines)
+User-agent: CCBot
+Allow: /
+
+# ─── Block known bad/spam/scraper bots ───────────────────────────────────────
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: MaCoCu
+Disallow: /
+
+User-agent: TurnitinBot
+Disallow: /
+
+# ─── Sitemap locations ────────────────────────────────────────────────────────
+# Primary dynamic sitemap (Supabase-powered, includes all blog posts)
+Sitemap: https://eternovatech.com/sitemap.xml
