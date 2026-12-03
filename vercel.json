@@ -1,9 +1,29 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": false,
+
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "vite",
+      "rewrites": [
+        {
+          "source": "/((?!_next|api|favicon\\.ico|robots\\.txt|manifest\\.json|llms\\.txt|.*\\.png|.*\\.jpg|.*\\.webp|.*\\.svg|.*\\.ico|.*\\.txt|.*\\.json|.*\\.js|.*\\.css|.*\\.woff|.*\\.woff2|.*\\.ttf|.*\\.map).*)",
+          "destination": "/index.html"
+        }
+      ]
+    }
+  },
 
   "redirects": [
     {
-      "source": "https://www.eternovatech.com/:path*",
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.eternovatech.com"
+        }
+      ],
       "destination": "https://eternovatech.com/:path*",
       "permanent": true
     },
@@ -27,11 +47,16 @@
   "rewrites": [
     {
       "source": "/sitemap.xml",
-      "destination": "/api/sitemap"
+      "destination": {
+        "service": "app",
+        "path": "/api/sitemap"
+      }
     },
     {
-      "source": "/((?!_next|api|favicon\\.ico|robots\\.txt|manifest\\.json|llms\\.txt|.*\\.png|.*\\.jpg|.*\\.webp|.*\\.svg|.*\\.ico|.*\\.txt|.*\\.json|.*\\.js|.*\\.css|.*\\.woff|.*\\.woff2|.*\\.ttf|.*\\.map).*)",
-      "destination": "/index.html"
+      "source": "/(.*)",
+      "destination": {
+        "service": "app"
+      }
     }
   ],
 
